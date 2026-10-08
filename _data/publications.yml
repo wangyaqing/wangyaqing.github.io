@@ -1,3 +1,38 @@
+- title: "From Few-Shot Learning to Data-Efficient Intelligence"
+  authors: "<strong>Yaqing Wang</strong>"
+  venue: "AI Magazine"
+  abbreviation: "AI Magazine"
+  year: 2026
+  link: ""
+
+- title: "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
+  authors: "Zaifei Yang, Weiyu Chen, <strong>Yaqing Wang</strong>, James T. Kwok"
+  venue: "Annual Conference on Neural Information Processing Systems"
+  abbreviation: "NeurIPS"
+  year: 2026
+  link: ""
+
+- title: "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task"
+  authors: "Li He, Jiaxian Guo, <strong>Yaqing Wang</strong>, Yue Yang, He Zhao, Stephen Wan, Dadong Wang, Lina Yao, Tongliang Liu"
+  venue: "Annual Conference on Neural Information Processing Systems"
+  abbreviation: "NeurIPS"
+  year: 2026
+  link: ""
+
+- title: "Adaptive Multi-Scenario Matching through Uncertainty-Aware Heterogeneous User Modeling"
+  authors: "Ruibing Wang, Haotong Du, Quanming Yao, <strong>Yaqing Wang</strong>"
+  venue: "Neural Networks"
+  abbreviation: "NN"
+  year: 2026
+  link: ""
+
+- title: "IdopGNN: A Graph Statistical Mechanics Model of Data Prediction"
+  authors: "Shuaikang Ma, Ang Dong, Guanyu Zhou, Fan Yang, Fei Long, <strong>Yaqing Wang</strong>, Shing-Tung Yau, Rongling Wu"
+  venue: "Data Analytics and Topology"
+  abbreviation: "DAT"
+  year: 2026
+  link: ""
+
 - title: "A Survey on Benchmarks of LLM-based GUI Agents"
   authors: "Yihong Chen, Shuai Wang, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "Transactions on Machine Learning Research"
@@ -310,4 +345,3 @@
   abbreviation: "IJCNN"
   year: 2017
   link: "https://ieeexplore.ieee.org/document/7966332/"
-

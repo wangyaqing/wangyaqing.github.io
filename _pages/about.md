@@ -15,7 +15,7 @@ Dr. Wang has published more than 40 papers in top-tier international conferences
 Dr. Wang serves as an Associate Editor of Neural Networks, an Editorial Board Member of Machine Learning, and an Area Chair for ACL ARR and ICLR. She is also an Associate Chair of the IEEE Task Force on Data-Efficient Agentic Learning.
 She is a recipient of the Hong Kong PhD Fellowship (2014–2018), was selected for Beijing Nova Program (2025), AAAI New Faculty Highlights (2026), 
 IJCAI Early Career Spotlights (2026), 
-and has been listed among the World’s Top 2% Scientists (2024-2025). She is a senior member of ACM, IEEE, and CCF. 
+and has been listed among the World’s Top 2% Scientists (2024-2026). She is a senior member of ACM, IEEE, and CCF. 
 
 
 # Research Interests
@@ -42,6 +42,10 @@ Please check [here](/recruitment/) for more details.
 
 
 # 🎉 News
+**2026.09**: My article presenting an overview of my research, from *few-shot learning* to *data-efficient intelligence*, has been accepted by **AI Magazine**.
+
+**2026.09**: Two papers on *molecular optimization with LLM agents for structure-based drug design* and *semi-supervised LLM alignment* have been accepted by **NeurIPS 2026**.
+
 **2026.08**: I am invited to be an **Area Chair** of ICLR and **Senior Program Committee Member** of AAAI. 
 
 **2026.06**: I start to serve as associate chair of [IEEE task force on Data-Efficient Agentic Learning (DEAL)](https://cis.taskforce.ieee.org/deal/). 
@@ -57,8 +61,6 @@ Please check [here](/recruitment/) for more details.
 **2026.04**: Our survey on *"Data-Efficient Agentic Learning"* has been accepted by **IJCAI 2026** Survey Track.
 
 **2026.04**: Our tutorial proposal *"Scalable Intelligence under Limited Supervision: Principles, Structures, and Adaptive Agents"* has been accepted for presentation at **IJCAI 2026**.
-
-**2026.04**: We will be hosting *a special session on [Data-Efficient Agentic Learning for Data Mining (DEAL-DM)](/adma26-deal-dm/)* at [ADMA 2026](https://adma2026.github.io/). We welcome your submissions. Submission deadline: **July 17, 2026 (AoE)**.
 
 **2026.04**: I am elevated to **CCF Senior Member**.
 

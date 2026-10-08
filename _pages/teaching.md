@@ -8,7 +8,7 @@ author_profile: true
 ## Course: Machine Intelligence 
   Qiuzhen College, Tsinghua University  
 
-  2025 Spring, 2025 Fall, 2026 Spring  
+  2025 Spring, 2025 Fall, 2026 Spring, 2026 Fall
 
   Course ID: 84760933-0 
 
