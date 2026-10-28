@@ -3,14 +3,14 @@
   venue: "AI Magazine"
   abbreviation: "AI Magazine"
   year: 2026
-  link: ""
+  link: "https://onlinelibrary.wiley.com/doi/pdf/10.1002/aaai.70104"
 
 - title: "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
   authors: "Zaifei Yang, Weiyu Chen, <strong>Yaqing Wang</strong>, James T. Kwok"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS"
   year: 2026
-  link: ""
+  link: "https://arxiv.org/pdf/2606.00555"
 
 - title: "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task"
   authors: "Li He, Jiaxian Guo, <strong>Yaqing Wang</strong>, Yue Yang, He Zhao, Stephen Wan, Dadong Wang, Lina Yao, Tongliang Liu"
@@ -24,6 +24,13 @@
   venue: "Neural Networks"
   abbreviation: "NN"
   year: 2026
+  link: "https://authors.elsevier.com/c/1nxva3BBjKzNYk"
+
+- title: "Entropy Spikes: Free Detection and Localization of LLM Hallucinations"
+  authors: "Kelly Chandra Wijaya, Xien Liu, <strong>Yaqing Wang</strong>"
+  venue: "Advanced Data Mining and Applications"
+  abbreviation: "ADMA"
+  year: 2026
   link: ""
 
 - title: "IdopGNN: A Graph Statistical Mechanics Model of Data Prediction"
@@ -31,28 +38,28 @@
   venue: "Data Analytics and Topology"
   abbreviation: "DAT"
   year: 2026
-  link: ""
+  link: "https://intlpress.com/JDetail/2059892308983668738"
 
 - title: "A Survey on Benchmarks of LLM-based GUI Agents"
   authors: "Yihong Chen, Shuai Wang, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "Transactions on Machine Learning Research"
   abbreviation: "TMLR"
   year: 2026
-  link: ""
+  link: "https://openreview.net/pdf?id=ri3yPWE21Q"
 
 - title: "Language Model Networks: Supervision-Efficient Learning through Dense Communication"
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "International Conference on Machine Learning"
   abbreviation: "ICML"
   year: 2026
-  link: ""  
+  link: "https://proceedings.mlr.press/v306/wu26bg/wu26bg.pdf"  
 
 - title: "Beyond Scaling: A Survey of Data-Efficient Learning for LLM Agents"
   authors: "<strong>Yaqing Wang</strong>, Zhenlin Luo, Peiyao Zhao, Yunfeng Cai, Quanming Yao"
   venue: "International Joint Conference on Artificial Intelligence"
   abbreviation: "IJCAI"
   year: 2026
-  link: ""
+  link: "https://ijcai.org/proceedings/2026/0893.pdf"
 
 - title: "DGNet: Discrete Green Networks for Data-Efficient Learning of Spatiotemporal PDEs"
   authors: "Yingjie Tan, Quanming Yao, <strong>Yaqing Wang</strong>"
