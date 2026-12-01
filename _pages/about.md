@@ -43,6 +43,10 @@ Please check [here](/recruitment/) for more details.
 
 # 🎉 News
 
+**2026.11**: Our work on *"Unified Relational Graph Learning for Molecular Representation"* has been accepted by **IEEE TPAMI**.
+
+**2026.11**: Our work on *"Personalized Benchmark for Smartphone GUI Agents"* has been accepted by **WSDM 2027**.
+
 **2026.10**: I am invited to be an **Area Chair** of ICML.
 
 **2026.09**: My article presenting an overview of my research, from *few-shot learning* to *data-efficient intelligence*, has been accepted by **AI Magazine**.
@@ -55,7 +59,7 @@ Please check [here](/recruitment/) for more details.
 
 **2026.05**: Our survey on  *Benchmarks of LLM-based GUI Agents* has been accepted by **TMLR 2026**.
 
-**2026.05**: I am selected into the **IJCAI-26 Early Career Spotlights**.
+**2026.05**: I am selected for the **IJCAI-26 Early Career Spotlights** Program (the only invited speaker based in Mainland China among the 14 selected worldwide).
 
 **2026.05**: I am elevated to **ACM Senior Member**.
 
@@ -77,7 +81,7 @@ Please check [here](/recruitment/) for more details.
 
 **2025.12**: Our work on *"Multifaceted Curriculum Learning on Heterogeneous Graphs"* has been accepted by **Neural Networks**.
 
-**2025.11**: I am selected into the **AAAI-26 New Faculty Highlights** Program (the only invited speaker from Mainland China among the 31 selected worldwide).
+**2025.11**: I am selected for the **AAAI-26 New Faculty Highlights** Program (the only invited speaker based in Mainland China among the 31 selected worldwide).
 
 **2025.11**: Our work on *"Graph-Based In-Context Example Selection for Multi-Step Reasoning"* has been accepted by **AAAI 2026**.
 

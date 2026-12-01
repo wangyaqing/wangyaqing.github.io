@@ -1,3 +1,17 @@
+- title: "Unified Relational Graph Learning for Molecular Representation under Property Cliffs"
+  authors: "<strong>Yaqing Wang</strong>, Yingjie Tan, Hansi Yang, Quanming Yao, James T. Kwok"
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  abbreviation: "TPAMI"
+  year: 2027
+  link: ""
+
+- title: "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agents"
+  authors: "Hongyi Nie, Xunyuan Liu, Yudong Bai, Ruibing Wang, Shiqi Fan, Yang Liu, <strong>Yaqing Wang</strong>, Wen Hua, Quanming Yao, Huixiang Zhang"
+  venue: "ACM International Conference on Web Search and Data Mining"
+  abbreviation: "WSDM"
+  year: 2027
+  link: ""
+
 - title: "From Few-Shot Learning to Data-Efficient Intelligence"
   authors: "<strong>Yaqing Wang</strong>"
   venue: "AI Magazine"
