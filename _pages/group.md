@@ -16,6 +16,7 @@ I lead the WMIX Group (short for **W**ang’s **M**achine **I**ntelligence + **X
 - Pengju Shao (2026.03 – now): PhD student, Qiuzhen College, Tsinghua University
 - Chunxi Zhang (2026.03 – now): PhD student, Qiuzhen College, Tsinghua University
 - Lingfeng Dou (2026.04 – now): PhD student, Qiuzhen College, Tsinghua University
+- Jialu Tian (2026.10 - now): Master student, Qiuzhen College, Tsinghua University
 
 ### Postdocs
 
@@ -39,5 +40,5 @@ Below is a list of interns who worked with me for more than 6 months:
 - Ziying Zhang (2024.1–now): Undergraduate student, Tsinghua University → PhD student, Tsinghua University  
 - Hongyi Nie (2024.5–2025.9): PhD student, Northwestern Polytechnical University  
 <!-- - Ying Li (2025.3–now): PhD in Physics, Peking University → Postdoctoral researcher, Tsinghua–BIMSA Joint Program -->
-- Ziyue Cai (2026.3–now): PhD student, Qiuzhen College, Tsinghua University
+- Ziyue Cai (2026.3–2026.12): PhD student, Qiuzhen College, Tsinghua University
 
