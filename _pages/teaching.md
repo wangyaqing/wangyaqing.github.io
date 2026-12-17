@@ -5,14 +5,23 @@ permalink: /teaching/
 author_profile: true
 ---
 
-## Course: Machine Intelligence 
-  Qiuzhen College, Tsinghua University  
+## Course: Deep Learning
+  Qiuzhen College, Tsinghua University
 
-  2025 Spring, 2025 Fall, 2026 Spring, 2026 Fall
+  Spring 2027
 
-  Course ID: 84760933-0 
+  Course ID: 84761063
 
-  *Machine Intelligence* is a course offered at Qiuzhen College, Tsinghua University, focusing on core topics in **machine learning (ML)** and **artificial intelligence (AI)**. Designed for students with a mathematics background, it emphasizes conceptual clarity and practical intuition, with examples in each lecture to connect theory and application. Topics include ML foundations, deep learning, and applications in vision, language, math and science.
+  *Deep Learning* is a **core course for Qiuzhen College’s Ph.D. qualifying examination in AI**. The course connects the mathematical foundations of deep neural networks with their implementation. Undergraduates and graduate students with a background in mathematics explore how architecture, optimization, and regularization affect training and generalization. The course also covers large language models and agents, and diverse applications.
+
+## Course: Machine Intelligence
+  Qiuzhen College, Tsinghua University
+
+  Spring 2025, Fall 2025, Spring 2026, Fall 2026
+
+  Course ID: 84760933-0
+
+  *Machine Intelligence* gives students with a background in mathematics a broad introduction to **machine learning and artificial intelligence**. Students compare classical algorithms and deep learning methods. Examples from computer vision, natural language processing, mathematics, and science show how the structure of a problem guides the choice of model.
 
 
 ## Seminar: BIMSA Colloquium
