@@ -11,12 +11,12 @@ I lead the WMIX Group (short for **W**ang’s **M**achine **I**ntelligence + **X
 
 - Yingjie Tan (2025.1 – now): PhD student, Qiuzhen College, Tsinghua University
 - Zhenlin Luo (2025.9 – now): PhD student, RUC-BIMSA Joint Program; M.Sc. in Statistics, National University of Singapore
-- Haifei Liu (2025.10 - now): Master student, Qiuzhen College, Tsinghua University
+- Haifei Liu (2025.10 - now): Master’s student, Qiuzhen College, Tsinghua University
 - Xuhua Wang (2025.12 – now): PhD student, Qiuzhen College, Tsinghua University
 - Pengju Shao (2026.03 – now): PhD student, Qiuzhen College, Tsinghua University
 - Chunxi Zhang (2026.03 – now): PhD student, Qiuzhen College, Tsinghua University
 - Lingfeng Dou (2026.04 – now): PhD student, Qiuzhen College, Tsinghua University
-- Jialu Tian (2026.10 - now): Master student, Qiuzhen College, Tsinghua University
+- Jialu Tian (2026.10 - now): Master’s student, Qiuzhen College, Tsinghua University
 
 ### Postdocs
 

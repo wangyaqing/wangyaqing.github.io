@@ -11,27 +11,28 @@ If you are interested, please contact me by email with your CV.
 
 ## ⭐ Ph.D. and Master's Positions for Students @ Qiuzhen College, Tsinghua
 
-Students at Qiuzhen College, Tsinghua University, at both the undergraduate and graduate levels, are warmly welcome to get in touch. 
+I welcome inquiries from undergraduate and graduate students at Qiuzhen College, Tsinghua University.
 
-I am particularly looking for students who are genuinely interested in AI research, especially in topics related to my research directions. Before reaching out, I encourage you to think carefully about your long-term research interests and motivations.
+I am especially interested in working with students who share my research interests in AI. Before you get in touch, please think about the research questions you want to pursue over the long term and why they interest you.
 
-For the first onsite meeting, please email me your CV (with a recent photo included). Prior project experience or strong programming background is not strictly required. I value much more qualities such as self-motivation, responsibility, and strong learning ability.
+Before our first in-person meeting, please email me your CV with a recent photo. Neither prior project experience nor a strong programming background is strictly required. I place more weight on self-motivation, a sense of responsibility, and the ability to learn quickly.
 
 ## 🧑‍🔬 Postdoctoral Positions through the Tsinghua-BIMSA Joint Program
 
 We welcome postdoctoral researchers to join us through the joint postdoctoral program between the [Yau Mathematical Sciences Center (YMSC) at Tsinghua University](https://ymsc.tsinghua.edu.cn/en/index.htm) and [BIMSA](https://www.bimsa.cn).
 
-**Requirements:** Ph.D. degree, or near completion, in Computer Science, Applied Mathematics, or related fields, with a strong research background. Applicants should have a good command of English and strong Python programming skills.
+**Requirements:** Applicants need a strong research background and a completed or nearly completed Ph.D. in computer science, applied mathematics, or a related field. Applicants should have a good command of English and strong Python programming skills.
 
-**Benefits:** We offer a competitive salary package and comprehensive benefits, including dining, housing, insurance, and travel support. Postdoctoral researchers will have opportunities to work on cutting-edge interdisciplinary projects, engage in industry collaborations, and collaborate closely with researchers at BIMSA, YMSC, and the Department of Electronic Engineering at Tsinghua University. Outstanding candidates may also explore future opportunities for subsequent appointments at BIMSA.
+**Benefits:** We offer a competitive salary package and comprehensive benefits, including dining, housing, insurance, and travel support. Postdoctoral researchers will have opportunities to work on cutting-edge interdisciplinary projects, engage in industry collaborations, and collaborate closely with researchers at BIMSA, YMSC, and the Department of Electronic Engineering at Tsinghua University. Outstanding candidates may also explore opportunities for further appointments at BIMSA.
 
-## 🎓 PhD Positions @ RUC–BIMSA Joint Program 
+## 🎓 Ph.D. Positions through the RUC–BIMSA Joint Program
+{: id="-phd-positions--rucbimsa-joint-program"}
 
-We welcome highly motivated Ph.D. candidates to join our group through a joint supervision program with [Renmin University of China (RUC)](https://www.ruc.edu.cn), in collaboration with the [Institute of Statistics and Big Data](http://isbd.ruc.edu.cn/English/index.htm) at RUC. Applicants **must hold a Master's degree** at the time of admission.
+We welcome highly motivated Ph.D. candidates to join our group through a joint supervision program with [Renmin University of China (RUC)](https://www.ruc.edu.cn), in collaboration with the [Institute of Statistics and Big Data](http://isbd.ruc.edu.cn/English/index.htm) at RUC. Applicants **must hold a master’s degree** at the time of admission.
 
-**Degree Program:** a 4-year program of Doctor of Philosophy (PhD) in Statistics. The Ph.D. degree will be conferred by RUC, while research supervision and daily academic activities will be primarily based at [BIMSA](https://www.bimsa.cn).
+**Degree Program:** RUC awards the degree for this four-year Ph.D. program in statistics. Research supervision and day-to-day academic activities take place primarily at [BIMSA](https://www.bimsa.cn).
 
-**Admissions and Process:** Admission is typically around May each year; please refer to the previous [official notice](https://mp.weixin.qq.com/s/UilQYJIqQEQsS4hgAz8TzQ). Early contact is strongly encouraged. Prospective students are welcome to engage in short-term research with our group before applying, so that both sides can better assess fit and alignment.
+**Admissions Process:** Admissions typically take place around May each year. For details, see the previous [official notice](https://mp.weixin.qq.com/s/UilQYJIqQEQsS4hgAz8TzQ). Early contact is strongly encouraged. Prospective students are welcome to engage in short-term research with our group before applying, so that both sides can better assess fit and alignment.
 
 
 

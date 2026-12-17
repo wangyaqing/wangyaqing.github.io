@@ -5,20 +5,34 @@ permalink: /publications/
 author_profile: true
 ---
 
-<p></p>
+{% assign archive_year = 2020 -%}
+{% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse -%}
+{% assign ordered = "" | split: "" -%}
+{% for year in years -%}
+  {% assign journals = year.items | where: "type", "journal" -%}
+  {% assign remaining = year.items | where_exp: "pub", "pub.type != 'journal'" -%}
+  {% assign ordered = ordered | concat: journals | concat: remaining -%}
+{% endfor -%}
 
-<ul>
-  {% assign publications = site.data.publications %}
-  {% for pub in publications %}
-  <li>
-      <a href="{{ pub.link }}" target="_blank" style="text-decoration: none;">
-      {{ pub.title }}
-      </a><br>
-      {{ pub.authors}}<br> <!-- Escape to ensure valid rendering -->
-      {{ pub.venue }}{% if pub.abbreviation %} (<strong><em>{{ pub.abbreviation }}</em></strong>){% endif %}, {{ pub.year }}<br>
-      {% if pub.code %}
-      <a href="{{ pub.code }}" target="_blank">[Code]</a>
-      {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+{% assign groups = ordered | group_by_exp: "pub", "pub.year | at_least: archive_year" -%}
+{% for group in groups -%}
+<section class="publication-year" aria-labelledby="year-{{ group.name }}">
+  <h2 id="year-{{ group.name }}">{{ group.name }}{% if group.name == archive_year %} <span>and Earlier</span>{% endif %}</h2>
+  <ul>
+    {%- for pub in group.items %}
+    <li>
+      {%- if pub.link and pub.link != empty %}
+        <a class="publication-title" href="{{ pub.link | escape }}" target="_blank" rel="noopener">{{ pub.title | escape }}</a>
+      {%- else %}
+        <span class="publication-title">{{ pub.title | escape }}</span>
+      {%- endif %}
+      <div>{{ pub.authors }}</div>
+      <div>
+        {{ pub.venue | escape }}{% if pub.abbreviation and pub.abbreviation != pub.venue %} (<strong><em>{{ pub.abbreviation | escape }}</em></strong>){% endif %}, {{ pub.year }}
+        {%- if pub.code %} <a href="{{ pub.code | escape }}" target="_blank" rel="noopener">[Code]</a>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endfor %}

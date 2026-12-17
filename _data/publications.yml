@@ -1,14 +1,64 @@
+- title: "QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents"
+  authors: "Yingjie Tan, Haiquan Qiu, Quanming Yao, Manyi Zhang, Xianzhi Yu, <strong>Yaqing Wang</strong>"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=VFgTMukSRE"
+
+- title: "Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding"
+  authors: "Ziying Zhang, <strong>Yaqing Wang</strong>, Yong Liu, Quanming Yao"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=B0oyr1Zdjv"
+
+- title: "What Algorithm Can Transformers Learn in Closed-Loop Interaction?"
+  authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=8OOMlVFxb0"
+
+- title: "Self-Generative Adversarial Fine-Tuning for Large Language Models"
+  authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=ePbLQZwhsL"
+
+- title: "Attention-Derived Memory-Use Traces for Agent Memory Refinement"
+  authors: "Yechao Hong, Haiquan Qiu, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=13FlZnpjSN"
+
+- title: "Spectral Alignment for Early Detection of Loss Explosion in Language Models"
+  authors: "Haiquan Qiu, You Wu, Yingjie Tan, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "International Conference on Learning Representations"
+  abbreviation: "ICLR"
+  type: conference
+  year: 2027
+  link: "https://openreview.net/pdf?id=lUc8vfAL8i"
+
 - title: "Unified Relational Graph Learning for Molecular Representation under Property Cliffs"
   authors: "<strong>Yaqing Wang</strong>, Yingjie Tan, Hansi Yang, Quanming Yao, James T. Kwok"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
   abbreviation: "TPAMI"
+  type: journal
   year: 2027
-  link: ""
+  link: "https://ieeexplore.ieee.org/document/11844147"
 
 - title: "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agents"
   authors: "Hongyi Nie, Xunyuan Liu, Yudong Bai, Ruibing Wang, Shiqi Fan, Yang Liu, <strong>Yaqing Wang</strong>, Wen Hua, Quanming Yao, Huixiang Zhang"
   venue: "ACM International Conference on Web Search and Data Mining"
   abbreviation: "WSDM"
+  type: conference
   year: 2027
   link: ""
 
@@ -16,6 +66,7 @@
   authors: "<strong>Yaqing Wang</strong>"
   venue: "AI Magazine"
   abbreviation: "AI Magazine"
+  type: journal
   year: 2026
   link: "https://onlinelibrary.wiley.com/doi/pdf/10.1002/aaai.70104"
 
@@ -23,6 +74,7 @@
   authors: "Zaifei Yang, Weiyu Chen, <strong>Yaqing Wang</strong>, James T. Kwok"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS"
+  type: conference
   year: 2026
   link: "https://arxiv.org/pdf/2606.00555"
 
@@ -30,13 +82,15 @@
   authors: "Li He, Jiaxian Guo, <strong>Yaqing Wang</strong>, Yue Yang, He Zhao, Stephen Wan, Dadong Wang, Lina Yao, Tongliang Liu"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS"
+  type: conference
   year: 2026
-  link: ""
+  link: "https://neurips.cc/virtual/2026/loc/sydney/poster/156029"
 
 - title: "Adaptive Multi-Scenario Matching through Uncertainty-Aware Heterogeneous User Modeling"
   authors: "Ruibing Wang, Haotong Du, Quanming Yao, <strong>Yaqing Wang</strong>"
   venue: "Neural Networks"
   abbreviation: "NN"
+  type: journal
   year: 2026
   link: "https://authors.elsevier.com/c/1nxva3BBjKzNYk"
 
@@ -44,6 +98,7 @@
   authors: "Kelly Chandra Wijaya, Xien Liu, <strong>Yaqing Wang</strong>"
   venue: "Advanced Data Mining and Applications"
   abbreviation: "ADMA"
+  type: conference
   year: 2026
   link: ""
 
@@ -51,6 +106,7 @@
   authors: "Shuaikang Ma, Ang Dong, Guanyu Zhou, Fan Yang, Fei Long, <strong>Yaqing Wang</strong>, Shing-Tung Yau, Rongling Wu"
   venue: "Data Analytics and Topology"
   abbreviation: "DAT"
+  type: journal
   year: 2026
   link: "https://intlpress.com/JDetail/2059892308983668738"
 
@@ -58,6 +114,7 @@
   authors: "Yihong Chen, Shuai Wang, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "Transactions on Machine Learning Research"
   abbreviation: "TMLR"
+  type: journal
   year: 2026
   link: "https://openreview.net/pdf?id=ri3yPWE21Q"
 
@@ -65,13 +122,23 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "International Conference on Machine Learning"
   abbreviation: "ICML"
+  type: conference
   year: 2026
   link: "https://proceedings.mlr.press/v306/wu26bg/wu26bg.pdf"  
+
+- title: "Toward Data-Efficient Intelligence: From Few-Shot Learning to Agentic Systems"
+  authors: "<strong>Yaqing Wang</strong>"
+  venue: "International Joint Conference on Artificial Intelligence"
+  abbreviation: "IJCAI"
+  type: conference
+  year: 2026
+  link: "https://ijcai.org/proceedings/2026/0913.pdf"
 
 - title: "Beyond Scaling: A Survey of Data-Efficient Learning for LLM Agents"
   authors: "<strong>Yaqing Wang</strong>, Zhenlin Luo, Peiyao Zhao, Yunfeng Cai, Quanming Yao"
   venue: "International Joint Conference on Artificial Intelligence"
   abbreviation: "IJCAI"
+  type: conference
   year: 2026
   link: "https://ijcai.org/proceedings/2026/0893.pdf"
 
@@ -79,6 +146,7 @@
   authors: "Yingjie Tan, Quanming Yao, <strong>Yaqing Wang</strong>"
   venue: "International Conference on Learning Representations"
   abbreviation: "ICLR"
+  type: conference
   year: 2026
   link: "https://openreview.net/pdf?id=EJ8HnNTEAv"  
 
@@ -86,6 +154,7 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
   abbreviation: "TPAMI"
+  type: journal
   year: 2026
   link: "https://www.computer.org/csdl/journal/tp/2026/05/11370629/2dOh4YW9sOs"  
 
@@ -93,6 +162,7 @@
   authors: "<strong>Yaqing Wang</strong>"
   venue: "AAAI Conference on Artificial Intelligence"
   abbreviation: "AAAI"
+  type: conference
   year: 2026
   link: "https://ojs.aaai.org/index.php/AAAI/article/view/41356"  
 
@@ -100,6 +170,7 @@
   authors: "Jiale Fu, <strong>Yaqing Wang</strong>, Simeng Han, Jiaming Fan, Xu Yang"
   venue: "AAAI Conference on Artificial Intelligence"
   abbreviation: "AAAI"
+  type: conference
   year: 2026
   link: "https://ojs.aaai.org/index.php/AAAI/article/view/40332"  
 
@@ -107,6 +178,7 @@
   authors: "Zhen Hao Wong, Hansi Yang, Quanming Yao, <strong>Yaqing Wang</strong>"
   venue: "Neural Networks"
   abbreviation: "NN"
+  type: journal
   year: 2026
   link: "https://doi.org/10.1016/j.neunet.2025.108438"  
 
@@ -114,6 +186,7 @@
   authors: "Yinzhu Cheng, Haihua Xie, <strong>Yaqing Wang</strong>, Miao He, Mingming Sun"
   venue: "Data Analytics and Topology"
   abbreviation: "DAT"
+  type: journal
   year: 2025
   link: "https://dx.doi.org/10.4310/DAT.260127000721"  
 
@@ -122,6 +195,7 @@
   authors: "Ziying Zhang, Quanming Yao, <strong>Yaqing Wang</strong>"
   venue: "Data Analytics and Topology"
   abbreviation: "DAT"
+  type: journal
   year: 2025
   link: "https://dx.doi.org/10.4310/DAT.251215211426"  
 
@@ -129,6 +203,7 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS Oral"
+  type: conference
   year: 2025
   link: "https://openreview.net/pdf?id=s6YHno8Ke3"  
   code: "https://github.com/LARS-research/ConML"
@@ -137,6 +212,7 @@
   authors: "Hongyi Nie, <strong>Yaqing Wang</strong>, Mingyang Zhou, Feiyang Pan, Quanming Yao, Zhen Wang"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS"
+  type: conference
   year: 2025
   link: "https://openreview.net/pdf?id=gkG8JOOUF4"  
 
@@ -144,6 +220,7 @@
   authors: "Haihua Xie, Yinzhu Cheng, <strong>Yaqing Wang</strong>, Miao He, Mingming Sun"
   venue: "Conference on Empirical Methods in Natural Language Processing"
   abbreviation: "EMNLP"
+  type: conference
   year: 2025
   link: "https://aclanthology.org/2025.emnlp-main.1100/"
 
@@ -152,6 +229,7 @@
   authors: "Haotong Du, <strong>Yaqing Wang</strong>, Fei Xiong, Lei Shao, Ming Liu, Hao Gu, Quanming Yao, Zhen Wang"
   venue: "ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
   abbreviation: "KDD"
+  type: conference
   year: 2025
   link: "https://dl.acm.org/doi/10.1145/3711896.3737079"
   code: "https://github.com/LARS-research/PERSCEN"
@@ -160,6 +238,7 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "International Conference on Learning Representations"
   abbreviation: "ICLR"
+  type: conference
   year: 2025
   link: "https://openreview.net/pdf?id=iLUcsecZJp"  
   code: "https://github.com/ovo67/Uni_ICL"
@@ -168,6 +247,7 @@
   authors: "Quanming Yao, Yongqi Zhang, <strong>Yaqing Wang</strong>, Nan Yin, James Kwok, Qiang Yang"
   venue: "AI Magazine"
   abbreviation: "AI Magazine"
+  type: journal
   year: 2025
   link: "http://dx.doi.org/10.1002/aaai.12211"
 
@@ -175,6 +255,7 @@
   authors: "<strong>Yaqing Wang</strong>, Hongming Piao, Daxiang Dong, Quanming Yao, Jingbo Zhou"
   venue: "ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
   abbreviation: "KDD"
+  type: conference
   year: 2024
   link: "https://dl.acm.org/doi/10.1145/3637528.3671784"
   code: "https://github.com/LARS-research/EmerG"
@@ -183,6 +264,7 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
   venue: "International Joint Conference on Artificial Intelligence"
   abbreviation: "IJCAI"
+  type: conference
   year: 2024
   link: "https://www.ijcai.org/proceedings/2024/576"
   code: "https://github.com/LARS-research/PACIA"
@@ -191,6 +273,7 @@
   authors: "Daxiang Dong, Shiguang Wu, <strong>Yaqing Wang</strong>, Jingbo Zhou, Haifeng Wang"
   venue: "IEEE Conference on Artificial Intelligence"
   abbreviation: "CAI"
+  type: conference
   year: 2024
   link: "https://ieeexplore.ieee.org/document/10605426"
 
@@ -198,6 +281,7 @@
   authors: "Quanming Yao, Zhenqian Shen, <strong>Yaqing Wang</strong>, Dejing Dou"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
   abbreviation: "TPAMI"
+  type: journal
   year: 2024
   link: "https://ieeexplore.ieee.org/document/10443285"
   code: "https://github.com/tata1661/PAR-NeurIPS21"
@@ -206,6 +290,7 @@
   authors: "Yongpan Zou, Yunshu Wang, Haozhi Dong, <strong>Yaqing Wang</strong>, Yanbo He, Kaishun Wu"
   venue: "IEEE Transactions on Mobile Computing"
   abbreviation: "TMC"
+  type: journal
   year: 2024
   link: "https://ieeexplore.ieee.org/document/10572364"
 
@@ -214,6 +299,7 @@
   authors: "<strong>Yaqing Wang</strong>, Zaifei Yang, Quanming Yao"
   venue: "Communications Medicine"
   abbreviation: "Commun. Med., Nature Portfolio"
+  type: journal
   year: 2024
   link: "https://www.nature.com/articles/s43856-024-00486-y"
   code: "https://github.com/LARS-research/KnowDDI"
@@ -223,6 +309,7 @@
   authors: "Jiang Bian, Jizhou Huang, Shilei Ji, Yuan Liao, Xuhong Li, Qingzhong Wang, Jingbo Zhou, <strong>Yaqing Wang</strong>, Dejing Dou, Haoyi Xiong"
   venue: "IEEE Transactions on Service Computing"
   abbreviation: "TSC"
+  type: journal
   year: 2023
   link: "https://ieeexplore.ieee.org/document/10154552"
 
@@ -230,6 +317,7 @@
   authors: "Yan Wen, Chen Gao, Lingling Yi, Liwei Qiu, <strong>Yaqing Wang</strong>, Yong Li"
   venue: "ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
   abbreviation: "KDD"
+  type: conference
   year: 2023
   link: "https://dl.acm.org/doi/abs/10.1145/3580305.3599322"
 
@@ -237,6 +325,7 @@
   authors: "Zhen Wang, Hongyi Nie, Wei Zheng, <strong>Yaqing Wang</strong>, Xuelong Li"
   venue: "IEEE Transactions on Cybernetics"
   abbreviation: "TCYB"
+  type: journal
   year: 2023
   link: "https://ieeexplore.ieee.org/document/10109187/"
 
@@ -244,6 +333,7 @@
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Qinghe Jing, Daxiang Dong, Dejing Dou, Quanming Yao"
   venue: "The Web Conference"
   abbreviation: "TheWebConf"
+  type: conference
   year: 2023
   link: "https://dl.acm.org/doi/abs/10.1145/3543507.3583344"
   code: "https://github.com/lars-research/coldnas"
@@ -252,6 +342,7 @@
   authors: "Kaixin Zheng, <strong>Yaqing Wang</strong>, Quanming Yao, Dejing Dou"
   venue: "Conference on Empirical Methods in Natural Language Processing"
   abbreviation: "EMNLP"
+  type: conference
   year: 2022
   link: "https://aclanthology.org/2022.emnlp-main.735/"
   code: "https://github.com/tata1661/SimpleSTC-EMNLP22"
@@ -260,6 +351,7 @@
   authors: "Yan Li, Xinjiang Lu, <strong>Yaqing Wang</strong>, Dejing Dou"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS"
+  type: conference
   year: 2022
   link: "https://proceedings.neurips.cc/paper_files/paper/2022/hash/91a85f3fb8f570e6be52b333b5ab017a-Abstract-Conference.html"
   code: "https://github.com/PaddlePaddle/PaddleSpatial/tree/main/research/D3VAE"
@@ -268,6 +360,7 @@
   authors: "Quanming Yao, <strong>Yaqing Wang</strong>, Bo Han, James T. Kwok"
   venue: "Journal of Machine Learning Research"
   abbreviation: "JMLR"
+  type: journal
   year: 2022
   link: "https://www.jmlr.org/papers/v23/20-1368.html"
 
@@ -275,6 +368,7 @@
   authors: "<strong>Yaqing Wang</strong>, Xin Tian, Haoyi Xiong, Yueyang Li, Zeyu Chen, Sheng Guo, Dejing Dou"
   venue: "Findings of the ACL: NAACL"
   abbreviation: "NAACL Findings"
+  type: conference
   year: 2022
   link: "https://aclanthology.org/2022.findings-naacl.81/"
   code: "https://github.com/PaddlePaddle/PaddleNLP/tree/develop/examples/few_shot/RGL"
@@ -283,6 +377,7 @@
   authors: "<strong>Yaqing Wang</strong>, Song Wang, Yanyan Li, Dejing Dou"
   venue: "International ACM SIGIR Conference on Research and Development in Information Retrieval"
   abbreviation: "SIGIR"
+  type: conference
   year: 2022
   link: "https://dl.acm.org/doi/10.1145/3477495.3531789"
 
@@ -290,6 +385,7 @@
   authors: "Xuhong Li, Haoyi Xiong, Yi Liu, Dingfu Zhou, Zeyu Chen, <strong>Yaqing Wang</strong>, Dejing Dou"
   venue: "Machine Learning"
   abbreviation: "MLJ"
+  type: journal
   year: 2022
   link: "https://link.springer.com/article/10.1007/s10994-022-06182-z"
   paper: "https://arxiv.org/pdf/2207.03335.pdf"
@@ -298,6 +394,7 @@
   authors: "Haoran Liu, Haoyi Xiong, <strong>Yaqing Wang</strong>, Haozhe An, Dongrui Wu, Dejing Dou"
   venue: "Machine Learning"
   abbreviation: "MLJ"
+  type: journal
   year: 2022
   link: "https://link.springer.com/article/10.1007/s10994-021-06076-6"
   paper: "https://arxiv.org/pdf/2110.02863.pdf"
@@ -306,6 +403,7 @@
   authors: "<strong>Yaqing Wang</strong>, Abulikemu Abuduweili, Quanming Yao, Dejing Dou"
   venue: "Annual Conference on Neural Information Processing Systems"
   abbreviation: "NeurIPS Spotlight"
+  type: conference
   year: 2021
   link: "https://papers.nips.cc/paper/2021/hash/91bc333f6967019ac47b49ca0f2fa757-Abstract.html"
   code: "https://github.com/tata1661/PAR-NeurIPS21"
@@ -314,6 +412,7 @@
   authors: "<strong>Yaqing Wang</strong>, Song Wang, Quanming Yao, Dejing Dou"
   venue: "Conference on Empirical Methods in Natural Language Processing"
   abbreviation: "EMNLP"
+  type: conference
   year: 2021
   link: "https://aclanthology.org/2021.emnlp-main.247/"
   code: "https://github.com/tata1661/SHINE-EMNLP21"
@@ -322,6 +421,7 @@
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok"
   venue: "The Web Conference"
   abbreviation: "TheWebConf"
+  type: conference
   year: 2021
   link: "https://dl.acm.org/doi/10.1145/3442381.3450142"
   paper: "https://arxiv.org/pdf/2008.06542.pdf"
@@ -330,6 +430,7 @@
   authors: "<strong>Yaqing Wang</strong>, James T. Kwok, Lionel M. Ni"
   venue: "IEEE Transactions on Image Processing"
   abbreviation: "TIP"
+  type: journal
   year: 2020
   link: "https://ieeexplore.ieee.org/abstract/document/9049336"
   paper: "https://arxiv.org/pdf/1903.03253.pdf"
@@ -338,6 +439,7 @@
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok, Lionel M. Ni"
   venue: "ACM Computing Surveys"
   abbreviation: "CSUR"
+  type: journal
   year: 2020
   link: "https://dl.acm.org/doi/10.1145/3386252?cid=99659542534"
   paper: "https://arxiv.org/pdf/1904.05046.pdf"
@@ -347,6 +449,7 @@
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok, Lionel M. Ni"
   venue: "International Conference on Machine Learning"
   abbreviation: "ICML"
+  type: conference
   year: 2018
   link: "http://proceedings.mlr.press/v80/wang18k.html"
   code: "https://github.com/tata1661/SCSC"
@@ -355,6 +458,7 @@
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok, Lionel M. Ni"
   venue: "IEEE Transactions on Image Processing"
   abbreviation: "TIP"
+  type: journal
   year: 2018
   link: "https://ieeexplore.ieee.org/document/8369154/?arnumber=8369154"
   paper: "https://arxiv.org/pdf/1706.06972.pdf"
@@ -364,5 +468,6 @@
   authors: "<strong>Yaqing Wang</strong>, James T. Kwok, Quanming Yao, Lionel M. Ni"
   venue: "International Joint Conference on Neural Networks"
   abbreviation: "IJCNN"
+  type: conference
   year: 2017
   link: "https://ieeexplore.ieee.org/document/7966332/"

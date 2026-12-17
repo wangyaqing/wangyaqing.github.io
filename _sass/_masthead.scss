@@ -54,5 +54,10 @@
   &--lg {
     padding-right: 2em;
     font-weight: 700;
+
+    // Leave room for the menu button once all navigation links are collapsed.
+    &:only-child {
+      padding-right: 0;
+    }
   }
 }
