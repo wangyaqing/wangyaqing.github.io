@@ -124,8 +124,12 @@
     break-inside: avoid;
   }
 
-  a {
+  a,
+  .publication-title {
     color: darken($link-color, 20%);
+  }
+
+  a {
     text-decoration: none;
 
     &:hover {

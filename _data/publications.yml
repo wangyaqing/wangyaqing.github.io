@@ -72,7 +72,7 @@
 
 - title: "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
   authors: "Zaifei Yang, Weiyu Chen, <strong>Yaqing Wang</strong>, James T. Kwok"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS"
   type: conference
   year: 2026
@@ -80,7 +80,7 @@
 
 - title: "Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task"
   authors: "Li He, Jiaxian Guo, <strong>Yaqing Wang</strong>, Yue Yang, He Zhao, Stephen Wan, Dadong Wang, Lina Yao, Tongliang Liu"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS"
   type: conference
   year: 2026
@@ -201,7 +201,7 @@
 
 - title: "Learning to Learn with Contrastive Meta-Objective"
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS Oral"
   type: conference
   year: 2025
@@ -210,7 +210,7 @@
 
 - title: "Adaptive Preference Arithmetic: Modeling Dynamic Preference Strengths for LLM Agent Personalization"
   authors: "Hongyi Nie, <strong>Yaqing Wang</strong>, Mingyang Zhou, Feiyang Pan, Quanming Yao, Zhen Wang"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS"
   type: conference
   year: 2025
@@ -349,7 +349,7 @@
 
 - title: "Generative Time Series Forecasting with Diffusion, Denoise and Disentanglement"
   authors: "Yan Li, Xinjiang Lu, <strong>Yaqing Wang</strong>, Dejing Dou"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS"
   type: conference
   year: 2022
@@ -401,7 +401,7 @@
 
 - title: "Property-Aware Relation Networks for Few-Shot Molecular Property Prediction"
   authors: "<strong>Yaqing Wang</strong>, Abulikemu Abuduweili, Quanming Yao, Dejing Dou"
-  venue: "Annual Conference on Neural Information Processing Systems"
+  venue: "Advances in Neural Information Processing Systems"
   abbreviation: "NeurIPS Spotlight"
   type: conference
   year: 2021
