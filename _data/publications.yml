@@ -62,6 +62,14 @@
   year: 2027
   link: ""
 
+- title: "Searching to Modulate for Cold-Start Recommendation"
+  authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  abbreviation: "TPAMI"
+  type: journal
+  year: 2026
+  link: "https://www.computer.org/csdl/journal/tp/2026/05/11370629/2dOh4YW9sOs"
+
 - title: "From Few-Shot Learning to Data-Efficient Intelligence"
   authors: "<strong>Yaqing Wang</strong>"
   venue: "AI Magazine"
@@ -69,6 +77,22 @@
   type: journal
   year: 2026
   link: "https://onlinelibrary.wiley.com/doi/pdf/10.1002/aaai.70104"
+
+- title: "Adaptive Multi-Scenario Matching through Uncertainty-Aware Heterogeneous User Modeling"
+  authors: "Ruibing Wang, Haotong Du, Quanming Yao, <strong>Yaqing Wang</strong>"
+  venue: "Neural Networks"
+  abbreviation: "NN"
+  type: journal
+  year: 2026
+  link: "https://authors.elsevier.com/c/1nxva3BBjKzNYk"
+
+- title: "Robust Heterogeneous Network Representation Learning by Multifaceted Curriculum Training"
+  authors: "Zhen Hao Wong, Hansi Yang, Quanming Yao, <strong>Yaqing Wang</strong>"
+  venue: "Neural Networks"
+  abbreviation: "NN"
+  type: journal
+  year: 2026
+  link: "https://doi.org/10.1016/j.neunet.2025.108438"
 
 - title: "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
   authors: "Zaifei Yang, Weiyu Chen, <strong>Yaqing Wang</strong>, James T. Kwok"
@@ -86,13 +110,13 @@
   year: 2026
   link: "https://neurips.cc/virtual/2026/loc/sydney/poster/156029"
 
-- title: "Adaptive Multi-Scenario Matching through Uncertainty-Aware Heterogeneous User Modeling"
-  authors: "Ruibing Wang, Haotong Du, Quanming Yao, <strong>Yaqing Wang</strong>"
-  venue: "Neural Networks"
-  abbreviation: "NN"
+- title: "A Survey on Benchmarks of LLM-based GUI Agents"
+  authors: "Yihong Chen, Shuai Wang, <strong>Yaqing Wang</strong>, Quanming Yao"
+  venue: "Transactions on Machine Learning Research"
+  abbreviation: "TMLR"
   type: journal
   year: 2026
-  link: "https://authors.elsevier.com/c/1nxva3BBjKzNYk"
+  link: "https://openreview.net/pdf?id=ri3yPWE21Q"
 
 - title: "Entropy Spikes: Free Detection and Localization of LLM Hallucinations"
   authors: "Kelly Chandra Wijaya, Xien Liu, <strong>Yaqing Wang</strong>"
@@ -109,14 +133,6 @@
   type: journal
   year: 2026
   link: "https://intlpress.com/JDetail/2059892308983668738"
-
-- title: "A Survey on Benchmarks of LLM-based GUI Agents"
-  authors: "Yihong Chen, Shuai Wang, <strong>Yaqing Wang</strong>, Quanming Yao"
-  venue: "Transactions on Machine Learning Research"
-  abbreviation: "TMLR"
-  type: journal
-  year: 2026
-  link: "https://openreview.net/pdf?id=ri3yPWE21Q"
 
 - title: "Language Model Networks: Supervision-Efficient Learning through Dense Communication"
   authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
@@ -148,15 +164,7 @@
   abbreviation: "ICLR"
   type: conference
   year: 2026
-  link: "https://openreview.net/pdf?id=EJ8HnNTEAv"  
-
-- title: "Searching to Modulate for Cold-Start Recommendation"
-  authors: "Shiguang Wu, <strong>Yaqing Wang</strong>, Quanming Yao"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
-  abbreviation: "TPAMI"
-  type: journal
-  year: 2026
-  link: "https://www.computer.org/csdl/journal/tp/2026/05/11370629/2dOh4YW9sOs"  
+  link: "https://openreview.net/pdf?id=EJ8HnNTEAv"
 
 - title: "From Few-Shot Learning to Data-Efficient Intelligence"
   authors: "<strong>Yaqing Wang</strong>"
@@ -174,13 +182,13 @@
   year: 2026
   link: "https://ojs.aaai.org/index.php/AAAI/article/view/40332"  
 
-- title: "Robust Heterogeneous Network Representation Learning by Multifaceted Curriculum Training"
-  authors: "Zhen Hao Wong, Hansi Yang, Quanming Yao, <strong>Yaqing Wang</strong>"
-  venue: "Neural Networks"
-  abbreviation: "NN"
+- title: "Beyond Scaleup: Knowledge‐Aware Parsimony Learning from Deep Networks"
+  authors: "Quanming Yao, Yongqi Zhang, <strong>Yaqing Wang</strong>, Nan Yin, James Kwok, Qiang Yang"
+  venue: "AI Magazine"
+  abbreviation: "AI Magazine"
   type: journal
-  year: 2026
-  link: "https://doi.org/10.1016/j.neunet.2025.108438"  
+  year: 2025
+  link: "http://dx.doi.org/10.1002/aaai.12211"
 
 - title: "Semantic Distance Measurement Based on Multi-Kernel Gaussian Processes"
   authors: "Yinzhu Cheng, Haihua Xie, <strong>Yaqing Wang</strong>, Miao He, Mingming Sun"
@@ -243,14 +251,6 @@
   link: "https://openreview.net/pdf?id=iLUcsecZJp"  
   code: "https://github.com/ovo67/Uni_ICL"
 
-- title: "Beyond Scaleup: Knowledge‐Aware Parsimony Learning from Deep Networks"
-  authors: "Quanming Yao, Yongqi Zhang, <strong>Yaqing Wang</strong>, Nan Yin, James Kwok, Qiang Yang"
-  venue: "AI Magazine"
-  abbreviation: "AI Magazine"
-  type: journal
-  year: 2025
-  link: "http://dx.doi.org/10.1002/aaai.12211"
-
 - title: "Warming Up Cold-Start CTR Prediction by Learning Item-Specific Feature Interactions"
   authors: "<strong>Yaqing Wang</strong>, Hongming Piao, Daxiang Dong, Quanming Yao, Jingbo Zhou"
   venue: "ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
@@ -286,14 +286,6 @@
   link: "https://ieeexplore.ieee.org/document/10443285"
   code: "https://github.com/tata1661/PAR-NeurIPS21"
 
-- title: "PreGesNet: Few-shot Acoustic Gesture Recognition Based on Task-adaptive Pretrained Networks"
-  authors: "Yongpan Zou, Yunshu Wang, Haozhi Dong, <strong>Yaqing Wang</strong>, Yanbo He, Kaishun Wu"
-  venue: "IEEE Transactions on Mobile Computing"
-  abbreviation: "TMC"
-  type: journal
-  year: 2024
-  link: "https://ieeexplore.ieee.org/document/10572364"
-
 
 - title: "Accurate and Interpretable Drug-drug Interaction Prediction Enabled by Knowledge Subgraph Learning"
   authors: "<strong>Yaqing Wang</strong>, Zaifei Yang, Quanming Yao"
@@ -304,6 +296,13 @@
   link: "https://www.nature.com/articles/s43856-024-00486-y"
   code: "https://github.com/LARS-research/KnowDDI"
 
+- title: "PreGesNet: Few-shot Acoustic Gesture Recognition Based on Task-adaptive Pretrained Networks"
+  authors: "Yongpan Zou, Yunshu Wang, Haozhi Dong, <strong>Yaqing Wang</strong>, Yanbo He, Kaishun Wu"
+  venue: "IEEE Transactions on Mobile Computing"
+  abbreviation: "TMC"
+  type: journal
+  year: 2024
+  link: "https://ieeexplore.ieee.org/document/10572364"
 
 - title: "Feynman: Federated Advertising for Ecosystems-Oriented Mobile Apps Recommendation"
   authors: "Jiang Bian, Jizhou Huang, Shilei Ji, Yuan Liao, Xuhong Li, Qingzhong Wang, Jingbo Zhou, <strong>Yaqing Wang</strong>, Dejing Dou, Haoyi Xiong"
@@ -426,15 +425,6 @@
   link: "https://dl.acm.org/doi/10.1145/3442381.3450142"
   paper: "https://arxiv.org/pdf/2008.06542.pdf"
 
-- title: "Generalized Convolutional Sparse Coding with Unknown Noise"
-  authors: "<strong>Yaqing Wang</strong>, James T. Kwok, Lionel M. Ni"
-  venue: "IEEE Transactions on Image Processing"
-  abbreviation: "TIP"
-  type: journal
-  year: 2020
-  link: "https://ieeexplore.ieee.org/abstract/document/9049336"
-  paper: "https://arxiv.org/pdf/1903.03253.pdf"
-
 - title: "Generalizing from a Few Examples: A Survey on Few-Shot Learning"
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok, Lionel M. Ni"
   venue: "ACM Computing Surveys"
@@ -444,6 +434,15 @@
   link: "https://dl.acm.org/doi/10.1145/3386252?cid=99659542534"
   paper: "https://arxiv.org/pdf/1904.05046.pdf"
   resources: "https://github.com/tata1661/FSL-Mate"
+
+- title: "Generalized Convolutional Sparse Coding with Unknown Noise"
+  authors: "<strong>Yaqing Wang</strong>, James T. Kwok, Lionel M. Ni"
+  venue: "IEEE Transactions on Image Processing"
+  abbreviation: "TIP"
+  type: journal
+  year: 2020
+  link: "https://ieeexplore.ieee.org/abstract/document/9049336"
+  paper: "https://arxiv.org/pdf/1903.03253.pdf"
 
 - title: "Online Convolutional Sparse Coding with Sample-Dependent Dictionary"
   authors: "<strong>Yaqing Wang</strong>, Quanming Yao, James T. Kwok, Lionel M. Ni"
